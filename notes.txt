@@ -1,0 +1,13 @@
+найти датасеты
+сделать анализ датасета/ов
+
+
+обработка данных и их структурирование 
+подсчёт данных и вывод их
+визуализация через питон 
+
+варианты датасетов
+https://www.kaggle.com/datasets/manavgupta92/from-data-entry-to-ceo-the-ai-job-threat-index
+https://www.kaggle.com/datasets/muhammadwaqas023/ai-impact-in-future-on-jobs-market-in-2030
+https://www.kaggle.com/datasets/aliraza1443/ai-job-displacement-risk-by-profession-2025
+https://www.kaggle.com/datasets/shree0910/ai-job-risk-and-salary-dataset-20152035
