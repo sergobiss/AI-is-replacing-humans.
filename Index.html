@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ИИ и Будущее Труда — Анализ профессий</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="badge">Аналитическая платформа</div>
+            <h1>ИИ как замена <span class="gradient-text">человеческому труду</span></h1>
+            <p class="subtitle">
+                Исследуйте влияние искусственного интеллекта на рынок труда. Введите название профессии, чтобы узнать актуальную статистику в цифрах: количество вакансий, сложность освоения, среднюю зарплату и риск автоматизации.
+            </p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Секция поиска -->
+        <section class="search-section">
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="professionInput" 
+                    placeholder="Введите профессию (например: Программист, Бухгалтер, Дизайнер)..." 
+                    autocomplete="off"
+                >
+                <button id="searchBtn">Анализировать</button>
+            </div>
+
+            <div class="quick-tags">
+                <span class="tags-label">Популярные запросы:</span>
+                <button class="tag" data-prof="Программист">Программист</button>
+                <button class="tag" data-prof="Дизайнер">Дизайнер</button>
+                <button class="tag" data-prof="Бухгалтер">Бухгалтер</button>
+                <button class="tag" data-prof="Копирайтер">Копирайтер</button>
+                <button class="tag" data-prof="Переводчик">Переводчик</button>
+                <button class="tag" data-prof="Врач">Врач</button>
+                <button class="tag" data-prof="Водитель">Водитель</button>
+                <button class="tag" data-prof="Юрист">Юрист</button>
+                <button class="tag" data-prof="Маркетолог">Маркетолог</button>
+                <button class="tag" data-prof="Учитель">Учитель</button>
+            </div>
+        </section>
+
+        <!-- Секция результатов -->
+        <section id="resultSection" class="result-section hidden">
+            <div class="result-header">
+                <div>
+                    <span class="result-label">Отчет по профессии:</span>
+                    <h2 id="profTitle">Название профессии</h2>
+                </div>
+                <div class="ai-risk-badge" id="aiRiskBadge">
+                    Риск замены ИИ: <strong id="aiRiskValue">0%</strong>
+                </div>
+            </div>
+
+            <!-- 3 главных показателя в цифрах -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">📊</div>
+                    <div class="stat-title">Кол-во вакансий</div>
+                    <div class="stat-number" id="vacanciesValue">0</div>
+                    <div class="stat-desc" id="vacanciesDesc">Активных предложений на рынке</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">🎓</div>
+                    <div class="stat-title">Сложность обучения</div>
+                    <div class="stat-number" id="difficultyValue">0 / 10</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="difficultyBar"></div>
+                    </div>
+                    <div class="stat-desc" id="difficultyDesc">Средний срок освоения</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">💰</div>
+                    <div class="stat-title">Средняя зарплата</div>
+                    <div class="stat-number" id="salaryValue">0 ₽</div>
+                    <div class="stat-desc" id="salaryDesc">Диапазон по рынку в месяц</div>
+                </div>
+            </div>
+
+            <!-- Блок влияния ИИ -->
+            <div class="ai-impact-card">
+                <h3>🤖 Прогноз влияния искусственного интеллекта</h3>
+                <div class="ai-meter-wrapper">
+                    <div class="ai-meter-labels">
+                        <span>Уровень автоматизации задач</span>
+                        <span id="aiMeterPercent">0%</span>
+                    </div>
+                    <div class="progress-bar large">
+                        <div class="progress-fill ai-fill" id="aiRiskBar"></div>
+                    </div>
+                </div>
+                <p id="aiVerdictText" class="verdict-text"></p>
+            </div>
+        </section>
+
+        <!-- Информационный блок по теме сайта -->
+        <section class="info-section">
+            <h2>Как ИИ меняет рынок труда уже сегодня?</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>⚡ Рутинные операции</h3>
+                    <p>Алгоритмы берут на себя до <strong>70%</strong> повторяющихся задач: ввод данных, первичную аналитику, генерацию шаблонных текстов и базовую верстку.</p>
+                </div>
+                <div class="info-card">
+                    <h3>🧠 Когнитивный труд</h3>
+                    <p>Большие языковые модели (LLM) и генеративные нейросети конкурируют не только с физическим трудом, но и с интеллектуальными профессиями.</p>
+                </div>
+                <div class="info-card">
+                    <h3>🤝 Гибридный формат</h3>
+                    <p>В большинстве сфер ИИ не уничтожает профессию полностью, а заменяет специалистов, которые не умеют использовать ИИ-инструменты в своей работе.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Проект «ИИ как замена человеческому труду». Статистика и аналитика профессий.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
